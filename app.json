@@ -7,20 +7,21 @@
     "icon": "./assets/icon.png",
     "scheme": "assetsnew",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
     "ios": {
-      "supportsTablet": true
-    },	
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.assetsnew",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
     "android": {
+      "package": "com.anonymous.assetsnew",
       "adaptiveIcon": {
-        "backgroundColor": "#000000",
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundImage": "./assets/images/android-icon-background.png",
-        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+        "backgroundColor": "#000000"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false,
-      "package": "com.anonymous.AssetsNew"
+      "predictiveBackGestureEnabled": false
     },
     "web": {
       "output": "static",
@@ -31,19 +32,17 @@
       [
         "expo-splash-screen",
         {
-          "image": "./assets/images/splash-icon.png",
-          "imageWidth": 200,
+          "image": "./assets/splash.png",
           "resizeMode": "contain",
-          "backgroundColor": "#ffffff",
-          "dark": {
-            "backgroundColor": "#000000"
-          }
+          "backgroundColor": "#ffffff"
         }
       ]
     ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "a2fb591e-f6a1-488b-a98c-ae4601e6bee6"
+      }
     }
   }
 }
